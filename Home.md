@@ -1,17 +1,10 @@
-<h3>College_ERP_PIS </h3>
-<b>Home</b>
-![](https://github.com/rrangari09/College_ERP_PIS/blob/master/home.jpg)
-<br/>
-<b>Admin</b>
-![](https://github.com/rrangari09/College_ERP_PIS/blob/master/admin.jpg)
-<br/>
-<b>Faculty</b>
-![](https://github.com/rrangari09/College_ERP_PIS/blob/master/faculty.jpg)
-<br/>
-<b>Student</b>
-![](https://github.com/rrangari09/College_ERP_PIS/blob/master/student.jpg)
-<br/>
-<b>Failure</b>
-![](https://github.com/rrangari09/College_ERP_PIS/blob/master/failure.jpg)
-
-
+College ERP Project
+College ERP management system is a solution for managing various facilities provided by the
+department to students ,faculties, and admin. Managing various kinds of users at a single place is
+relatively simpler than managing each user individually. The management here means giving
+various permissions to the users according to the permissions allowed for that particular user.
+Some of the advantages of this application is
+1. Reduction in manual work
+2. Data remains synchronous.
+3. Availability
+4. Customization is possible.
